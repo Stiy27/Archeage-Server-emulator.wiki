@@ -1,6 +1,7 @@
 Open source server software for ArcheAge written in .Net Core
 
-Welcome to the AAEmu wiki!
+Welcome to the AAEmu wiki!<br>
+<li>
 [Understanding AAEmu Components](https://github.com/NL0bP/Archeage-Server-emulator/wiki/Components)<br>
 Installation & Setup
 [New Guide](https://github.com/NL0bP/Archeage-Server-emulator/wiki/Installation-&-Setup)
@@ -10,3 +11,4 @@ Downloads
 [Client](https://github.com/NL0bP/Archeage-Server-emulator/wiki/Client)
 [Server](https://github.com/NL0bP/Archeage-Server-emulator/wiki/Server)
 [FAQ](https://github.com/NL0bP/Archeage-Server-emulator/wiki/FAQ)
+</li>
